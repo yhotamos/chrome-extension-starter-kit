@@ -1,4 +1,5 @@
 import type { Theme } from "../types";
+import { updateRelatedTheme } from "./related";
 
 /**
  * テーマ取得
@@ -23,6 +24,7 @@ export function applyTheme(theme: Theme): void {
 
   const applyToBody = () => {
     toggleBodyTheme(resolvedTheme);
+    updateRelatedTheme();
     updateThemeMenu(theme);
     setTheme(theme);
   };

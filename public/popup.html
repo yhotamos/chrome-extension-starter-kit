@@ -104,6 +104,10 @@
       <a class="nav-link p-1 p-md-2" id="info-tab" data-bs-toggle="tab" href="#info" role="tab" aria-controls="info"
         aria-selected="false">情報</a>
     </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link p-1 p-md-2" id="related-tab" type="button" data-bs-toggle="tab"
+        data-bs-target="#related" role="tab" aria-controls="related" aria-selected="false">関連</button>
+    </li>
   </ul>
 
 
@@ -260,6 +264,46 @@
       <div class="ps-0 " style="margin-bottom: 180px;">
         <h5 class="ps-1">プライバシー</h5>
         <div id="privacy-policy-content" class="m-2"></div>
+      </div>
+    </div>
+
+    <!-- 関連 -->
+    <div class="tab-pane fade mt-1 mx-1 pb-4" id="related" role="tabpanel" aria-labelledby="related-tab">
+      <a class="d-block text-end small mb-1 me-2" id="related-products-link" target="_blank"
+        rel="noopener noreferrer">プロダクト一覧を開く<i class="bi bi-box-arrow-up-right ms-1"
+          aria-hidden="true"></i></a>
+      <div class="position-relative overflow-hidden">
+        <iframe class="d-block w-100 border-0 min-vh-100" style="frame-sizing: content-height;"
+          title="YHOTAMOSの製品一覧"
+          loading="lazy" referrerpolicy="no-referrer"
+          sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+        <div class="d-none position-absolute top-0 start-0 end-0 bottom-0 bg-body p-1"
+          id="related-loading" role="status">
+          <span class="visually-hidden">読み込み中</span>
+          <div class="placeholder-wave text-body-secondary" aria-hidden="true">
+            <div class="d-flex gap-2 p-2 border-bottom">
+              <div class="ratio ratio-16x9 w-25 flex-shrink-0"><span class="placeholder rounded"></span></div>
+              <div class="d-flex flex-column flex-grow-1 justify-content-center gap-2">
+                <span class="placeholder col-8 rounded"></span>
+                <span class="placeholder placeholder-sm col-10 rounded"></span>
+              </div>
+            </div>
+            <div class="d-flex gap-2 p-2 border-bottom">
+              <div class="ratio ratio-16x9 w-25 flex-shrink-0"><span class="placeholder rounded"></span></div>
+              <div class="d-flex flex-column flex-grow-1 justify-content-center gap-2">
+                <span class="placeholder col-7 rounded"></span>
+                <span class="placeholder placeholder-sm col-9 rounded"></span>
+              </div>
+            </div>
+            <div class="d-flex gap-2 p-2">
+              <div class="ratio ratio-16x9 w-25 flex-shrink-0"><span class="placeholder rounded"></span></div>
+              <div class="d-flex flex-column flex-grow-1 justify-content-center gap-2">
+                <span class="placeholder col-9 rounded"></span>
+                <span class="placeholder placeholder-sm col-8 rounded"></span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
