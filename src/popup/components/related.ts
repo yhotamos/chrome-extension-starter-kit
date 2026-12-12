@@ -1,10 +1,11 @@
-const PRODUCTS_URL = "https://yhotamos.com/products";
+import meta from "../../../public/manifest.meta.json";
+
 const PRODUCT_CATEGORY = "Chrome 拡張機能";
 
 export function setupRelatedTab(): void {
   const link = document.querySelector<HTMLAnchorElement>("#related-products-link");
   if (link) {
-    const url = new URL(PRODUCTS_URL);
+    const url = new URL(meta.products_url);
     url.searchParams.set("category", PRODUCT_CATEGORY);
     link.href = url.href;
   }
@@ -30,7 +31,7 @@ export function updateRelatedTheme(): void {
     bg: colors.getPropertyValue("--bs-body-bg").trim() || fallback.bg,
     color: colors.getPropertyValue("--bs-body-color").trim() || fallback.color,
   });
-  const src = `${PRODUCTS_URL}/embed?${params}`;
+  const src = `${meta.products_url}/embed?${params}`;
   if (frame.src === src) return;
 
   const loading = document.getElementById("related-loading");
