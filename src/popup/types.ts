@@ -14,6 +14,7 @@ export type ManifestMetadata = {
   publisher?: string;
   developer?: string;
   github_url?: string;
+  products_url?: string;
   [key: string]: unknown;
 };
 
