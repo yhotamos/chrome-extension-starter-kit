@@ -1,6 +1,7 @@
 import "./popup.css";
 import "bootstrap/js/dist/tab.js";
 import "bootstrap/js/dist/collapse.js";
+import { setupRelatedTab } from "./components/related";
 import { applyTheme, getTheme } from "./components/theme";
 import { PopupManager } from "./manager";
 
@@ -12,4 +13,7 @@ try {
   // ignore
 }
 
-document.addEventListener("DOMContentLoaded", () => new PopupManager());
+document.addEventListener("DOMContentLoaded", () => {
+  setupRelatedTab();
+  new PopupManager();
+});
